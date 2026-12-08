@@ -46,11 +46,28 @@ unique class.
   `analyse_resultats.json`, rapport PDF.
 - `data/` : CSV de campagne (n = 357), réduit 2 000 et dérivés, table
   d'encodage.
-- `results/` : signatures moteur 1, paires, champion (les checkpoints
-  par paire/cible restent dans l'archive zip locale, 530 fichiers,
-  SHA-256 `ccfec8a9b3317fcd7b51858eb37b8a364614751294daece061ee68713ce11e8c`).
+- `results/` : signatures agrégées moteur 1, paires, champion, et
+  `results/checkpoints/` : les 507 fichiers de checkpoints individuels
+  (485 moteur 1 : 23 contrôles + 462 paires contrôle×cible ; 22
+  champion, une par cible) — la matière première, rien n'est gardé en
+  local seulement.
 - `figures/`, `code/` : runners et analyse (moteurs copiés tels quels
   de la campagne du 6 décembre, aucun code moteur modifié).
+- `MANIFEST_SHA256.txt` : hachage SHA-256 de chaque fichier publié.
+- Release `v1.0` : archive zip complète de la campagne (530 fichiers,
+  SHA-256 `ccfec8a9b3317fcd7b51858eb37b8a364614751294daece061ee68713ce11e8c`).
+
+## Reproduire
+
+1. Données : `data/mushrooms_tension_357.csv` (n = 357, graine 42),
+   encodage dans `data/mapping_encodage.json`.
+2. `PYTHONHASHSEED=0`, puis `code/run_campaign.sh` (reprenable par
+   checkpoints : moteur 1 → paires → champion, chaque étape sautée si
+   son CSV existe).
+3. `code/analyse_resultats.py` régénère `analyse_resultats.json` ;
+   `code/build_rapport.py` régénère le PDF.
+4. Vérifier : comptes 13 156 + 220 + 572 = 13 948 ; hachages contre
+   `MANIFEST_SHA256.txt`.
 
 PDF SHA-256 :
 `4a4be522f0ad96a980dbc4f30c278794e5b224b0a09f14091dea8e1613f0f711`.

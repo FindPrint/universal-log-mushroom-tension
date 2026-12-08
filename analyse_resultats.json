@@ -1,0 +1,1170 @@
+{
+ "comptes": {
+  "moteur1": 13156,
+  "paires": 220,
+  "champion": 572
+ },
+ "sha256": {
+  "results/moteur1_rotations_signatures.csv": "51863e983b676a842ae74ed6e604ca211f582f5ab35be141e26e17288ecc298f",
+  "results/moteur1_paires_top5.csv": "46c512adf40bc7750354463ece055daa609e56ab0c7eb887a9765e60ba538713",
+  "results/champion_signatures.csv": "3b39bf324ad131f79b1d3a1defab2a8eadb3aa159b32057b91d87b2dacb38e0a",
+  "data/mushrooms_tension_357.csv": "7da275e7287f6598fa533fe3c2effe89188279f80d6f854944305685b1c25823",
+  "campaign.log": "e160d68781fa73b168d9451b9e28c0a2e097dbbb524482a72429d1749ab1d81a"
+ },
+ "m1_full_n": 506,
+ "m1_full_verdicts": {
+  "NULL_CONTRADICTED": 424,
+  "SATURATED": 64,
+  "DIVERGENT": 13,
+  "TENSION_SPLIT": 5
+ },
+ "m1_all_verdicts": {
+  "NULL_CONTRADICTED": 10910,
+  "DIVERGENT": 324,
+  "SATURATED": 1827,
+  "TENSION_SPLIT": 87,
+  "CRITICAL": 8
+ },
+ "m1_full_par_controle": {
+  "bruises": {
+   "NULL_CONTRADICTED": 18,
+   "SATURATED": 2,
+   "TENSION_SPLIT": 1,
+   "DIVERGENT": 1
+  },
+  "cap-color": {
+   "NULL_CONTRADICTED": 20,
+   "DIVERGENT": 2
+  },
+  "cap-shape": {
+   "NULL_CONTRADICTED": 19,
+   "DIVERGENT": 2,
+   "SATURATED": 1
+  },
+  "cap-surface": {
+   "NULL_CONTRADICTED": 20,
+   "DIVERGENT": 1,
+   "SATURATED": 1
+  },
+  "class": {
+   "NULL_CONTRADICTED": 17,
+   "SATURATED": 5
+  },
+  "gill-attachment": {
+   "DIVERGENT": 1,
+   "NULL_CONTRADICTED": 19,
+   "SATURATED": 2
+  },
+  "gill-color": {
+   "NULL_CONTRADICTED": 19,
+   "TENSION_SPLIT": 1,
+   "SATURATED": 2
+  },
+  "gill-size": {
+   "NULL_CONTRADICTED": 19,
+   "SATURATED": 3
+  },
+  "gill-spacing": {
+   "NULL_CONTRADICTED": 21,
+   "SATURATED": 1
+  },
+  "habitat": {
+   "SATURATED": 3,
+   "NULL_CONTRADICTED": 17,
+   "TENSION_SPLIT": 1,
+   "DIVERGENT": 1
+  },
+  "odor": {
+   "SATURATED": 3,
+   "NULL_CONTRADICTED": 19
+  },
+  "population": {
+   "NULL_CONTRADICTED": 12,
+   "SATURATED": 10
+  },
+  "ring-number": {
+   "NULL_CONTRADICTED": 18,
+   "SATURATED": 3,
+   "DIVERGENT": 1
+  },
+  "ring-type": {
+   "NULL_CONTRADICTED": 15,
+   "SATURATED": 5,
+   "TENSION_SPLIT": 1,
+   "DIVERGENT": 1
+  },
+  "spore-print-color": {
+   "NULL_CONTRADICTED": 20,
+   "SATURATED": 2
+  },
+  "stalk-color-above-ring": {
+   "NULL_CONTRADICTED": 19,
+   "SATURATED": 3
+  },
+  "stalk-color-below-ring": {
+   "NULL_CONTRADICTED": 19,
+   "SATURATED": 3
+  },
+  "stalk-root": {
+   "SATURATED": 8,
+   "NULL_CONTRADICTED": 12,
+   "DIVERGENT": 1,
+   "TENSION_SPLIT": 1
+  },
+  "stalk-shape": {
+   "NULL_CONTRADICTED": 19,
+   "SATURATED": 3
+  },
+  "stalk-surface-above-ring": {
+   "NULL_CONTRADICTED": 21,
+   "SATURATED": 1
+  },
+  "stalk-surface-below-ring": {
+   "SATURATED": 2,
+   "NULL_CONTRADICTED": 19,
+   "DIVERGENT": 1
+  },
+  "veil-color": {
+   "DIVERGENT": 1,
+   "NULL_CONTRADICTED": 20,
+   "SATURATED": 1
+  },
+  "veil-type": {
+   "NULL_CONTRADICTED": 22
+  }
+ },
+ "m1_ablation": {
+  "n": 10626,
+  "changes": 1080,
+  "taux": 0.10163749294184077
+ },
+ "m1_ablation_par_controle": {
+  "stalk-root": {
+   "changes": 79,
+   "n": 462,
+   "taux": 0.170995670995671
+  },
+  "odor": {
+   "changes": 75,
+   "n": 462,
+   "taux": 0.16233766233766234
+  },
+  "population": {
+   "changes": 66,
+   "n": 462,
+   "taux": 0.14285714285714285
+  },
+  "ring-type": {
+   "changes": 63,
+   "n": 462,
+   "taux": 0.13636363636363635
+  },
+  "cap-color": {
+   "changes": 62,
+   "n": 462,
+   "taux": 0.1341991341991342
+  },
+  "gill-size": {
+   "changes": 61,
+   "n": 462,
+   "taux": 0.13203463203463203
+  },
+  "class": {
+   "changes": 59,
+   "n": 462,
+   "taux": 0.1277056277056277
+  },
+  "bruises": {
+   "changes": 57,
+   "n": 462,
+   "taux": 0.12337662337662338
+  },
+  "habitat": {
+   "changes": 56,
+   "n": 462,
+   "taux": 0.12121212121212122
+  },
+  "stalk-surface-below-ring": {
+   "changes": 53,
+   "n": 462,
+   "taux": 0.11471861471861472
+  },
+  "gill-color": {
+   "changes": 52,
+   "n": 462,
+   "taux": 0.11255411255411256
+  },
+  "ring-number": {
+   "changes": 50,
+   "n": 462,
+   "taux": 0.10822510822510822
+  },
+  "cap-shape": {
+   "changes": 49,
+   "n": 462,
+   "taux": 0.10606060606060606
+  },
+  "gill-spacing": {
+   "changes": 43,
+   "n": 462,
+   "taux": 0.09307359307359307
+  },
+  "cap-surface": {
+   "changes": 42,
+   "n": 462,
+   "taux": 0.09090909090909091
+  },
+  "veil-color": {
+   "changes": 38,
+   "n": 462,
+   "taux": 0.08225108225108226
+  },
+  "gill-attachment": {
+   "changes": 36,
+   "n": 462,
+   "taux": 0.07792207792207792
+  },
+  "stalk-color-below-ring": {
+   "changes": 32,
+   "n": 462,
+   "taux": 0.06926406926406926
+  },
+  "spore-print-color": {
+   "changes": 30,
+   "n": 462,
+   "taux": 0.06493506493506493
+  },
+  "stalk-surface-above-ring": {
+   "changes": 21,
+   "n": 462,
+   "taux": 0.045454545454545456
+  },
+  "stalk-color-above-ring": {
+   "changes": 21,
+   "n": 462,
+   "taux": 0.045454545454545456
+  },
+  "stalk-shape": {
+   "changes": 20,
+   "n": 462,
+   "taux": 0.04329004329004329
+  },
+  "veil-type": {
+   "changes": 15,
+   "n": 462,
+   "taux": 0.032467532467532464
+  }
+ },
+ "m1_ablation_par_cible": {
+  "cap-surface": {
+   "changes": 79,
+   "n": 462,
+   "taux": 0.170995670995671
+  },
+  "bruises": {
+   "changes": 72,
+   "n": 462,
+   "taux": 0.15584415584415584
+  },
+  "stalk-shape": {
+   "changes": 71,
+   "n": 462,
+   "taux": 0.15367965367965367
+  },
+  "stalk-root": {
+   "changes": 71,
+   "n": 462,
+   "taux": 0.15367965367965367
+  },
+  "class": {
+   "changes": 64,
+   "n": 462,
+   "taux": 0.13852813852813853
+  },
+  "ring-type": {
+   "changes": 61,
+   "n": 462,
+   "taux": 0.13203463203463203
+  },
+  "odor": {
+   "changes": 60,
+   "n": 462,
+   "taux": 0.12987012987012986
+  },
+  "gill-size": {
+   "changes": 58,
+   "n": 462,
+   "taux": 0.12554112554112554
+  },
+  "stalk-color-above-ring": {
+   "changes": 58,
+   "n": 462,
+   "taux": 0.12554112554112554
+  },
+  "population": {
+   "changes": 56,
+   "n": 462,
+   "taux": 0.12121212121212122
+  },
+  "gill-spacing": {
+   "changes": 51,
+   "n": 462,
+   "taux": 0.11038961038961038
+  },
+  "spore-print-color": {
+   "changes": 50,
+   "n": 462,
+   "taux": 0.10822510822510822
+  },
+  "ring-number": {
+   "changes": 47,
+   "n": 462,
+   "taux": 0.10173160173160173
+  },
+  "cap-color": {
+   "changes": 44,
+   "n": 462,
+   "taux": 0.09523809523809523
+  },
+  "gill-attachment": {
+   "changes": 43,
+   "n": 462,
+   "taux": 0.09307359307359307
+  },
+  "stalk-surface-below-ring": {
+   "changes": 40,
+   "n": 462,
+   "taux": 0.08658008658008658
+  },
+  "stalk-surface-above-ring": {
+   "changes": 38,
+   "n": 462,
+   "taux": 0.08225108225108226
+  },
+  "habitat": {
+   "changes": 38,
+   "n": 462,
+   "taux": 0.08225108225108226
+  },
+  "veil-color": {
+   "changes": 37,
+   "n": 462,
+   "taux": 0.08008658008658008
+  },
+  "cap-shape": {
+   "changes": 20,
+   "n": 462,
+   "taux": 0.04329004329004329
+  },
+  "stalk-color-below-ring": {
+   "changes": 16,
+   "n": 462,
+   "taux": 0.03463203463203463
+  },
+  "gill-color": {
+   "changes": 6,
+   "n": 462,
+   "taux": 0.012987012987012988
+  },
+  "veil-type": {
+   "changes": 0,
+   "n": 462,
+   "taux": 0.0
+  }
+ },
+ "m1_ablation_par_flux_retire": {
+  "gill-size": {
+   "changes": 62,
+   "n": 462,
+   "taux": 0.1341991341991342
+  },
+  "gill-spacing": {
+   "changes": 57,
+   "n": 462,
+   "taux": 0.12337662337662338
+  },
+  "stalk-shape": {
+   "changes": 56,
+   "n": 462,
+   "taux": 0.12121212121212122
+  },
+  "ring-number": {
+   "changes": 54,
+   "n": 462,
+   "taux": 0.11688311688311688
+  },
+  "class": {
+   "changes": 54,
+   "n": 462,
+   "taux": 0.11688311688311688
+  },
+  "bruises": {
+   "changes": 53,
+   "n": 462,
+   "taux": 0.11471861471861472
+  },
+  "stalk-surface-above-ring": {
+   "changes": 52,
+   "n": 462,
+   "taux": 0.11255411255411256
+  },
+  "habitat": {
+   "changes": 50,
+   "n": 462,
+   "taux": 0.10822510822510822
+  },
+  "gill-attachment": {
+   "changes": 49,
+   "n": 462,
+   "taux": 0.10606060606060606
+  },
+  "gill-color": {
+   "changes": 49,
+   "n": 462,
+   "taux": 0.10606060606060606
+  },
+  "spore-print-color": {
+   "changes": 49,
+   "n": 462,
+   "taux": 0.10606060606060606
+  },
+  "population": {
+   "changes": 48,
+   "n": 462,
+   "taux": 0.1038961038961039
+  },
+  "cap-surface": {
+   "changes": 47,
+   "n": 462,
+   "taux": 0.10173160173160173
+  },
+  "odor": {
+   "changes": 47,
+   "n": 462,
+   "taux": 0.10173160173160173
+  },
+  "ring-type": {
+   "changes": 47,
+   "n": 462,
+   "taux": 0.10173160173160173
+  },
+  "cap-shape": {
+   "changes": 47,
+   "n": 462,
+   "taux": 0.10173160173160173
+  },
+  "stalk-root": {
+   "changes": 45,
+   "n": 462,
+   "taux": 0.09740259740259741
+  },
+  "cap-color": {
+   "changes": 41,
+   "n": 462,
+   "taux": 0.08874458874458875
+  },
+  "stalk-surface-below-ring": {
+   "changes": 41,
+   "n": 462,
+   "taux": 0.08874458874458875
+  },
+  "stalk-color-below-ring": {
+   "changes": 38,
+   "n": 462,
+   "taux": 0.08225108225108226
+  },
+  "veil-color": {
+   "changes": 36,
+   "n": 462,
+   "taux": 0.07792207792207792
+  },
+  "stalk-color-above-ring": {
+   "changes": 32,
+   "n": 462,
+   "taux": 0.06926406926406926
+  },
+  "veil-type": {
+   "changes": 26,
+   "n": 462,
+   "taux": 0.05627705627705628
+  }
+ },
+ "m1_transitions_ablation": {
+  "NULL_CONTRADICTED -> SATURATED": 352,
+  "SATURATED -> NULL_CONTRADICTED": 207,
+  "DIVERGENT -> NULL_CONTRADICTED": 206,
+  "NULL_CONTRADICTED -> DIVERGENT": 198,
+  "TENSION_SPLIT -> SATURATED": 63,
+  "SATURATED -> TENSION_SPLIT": 30,
+  "TENSION_SPLIT -> NULL_CONTRADICTED": 7,
+  "NULL_CONTRADICTED -> TENSION_SPLIT": 5,
+  "SATURATED -> DIVERGENT": 4,
+  "SATURATED -> CRITICAL": 3,
+  "NULL_CONTRADICTED -> CRITICAL": 3,
+  "DIVERGENT -> TENSION_SPLIT": 1,
+  "DIVERGENT -> SATURATED": 1
+ },
+ "m1_add": {
+  "ADD_ALL": {
+   "changes": 82,
+   "n": 506,
+   "taux": 0.16205533596837945
+  },
+  "ADD_entropie_rang": {
+   "changes": 59,
+   "n": 506,
+   "taux": 0.116600790513834
+  },
+  "ADD_nb_modalites_rares": {
+   "changes": 62,
+   "n": 506,
+   "taux": 0.1225296442687747
+  },
+  "ADD_rarete_moyenne": {
+   "changes": 56,
+   "n": 506,
+   "taux": 0.11067193675889328
+  },
+  "TOUS": {
+   "changes": 259,
+   "n": 2024,
+   "taux": 0.12796442687747037
+  }
+ },
+ "paires": {
+  "n": 220,
+  "changes": 50,
+  "taux": 0.22727272727272727
+ },
+ "paires_interactions": {
+  "annulation": 48,
+  "flip_partage": 43,
+  "invariant": 122,
+  "synergie_pure": 7
+ },
+ "ch_full_verdicts": {
+  "DIM_ANOMALY_VS_SURROGATE": 1,
+  "LINEAR_OR_STOCHASTIC_NULL": 19,
+  "NONLINEAR_STRUCTURE": 1,
+  "INSUFFICIENT_VALID_SURROGATES": 1
+ },
+ "ch_all_verdicts": {
+  "DIM_ANOMALY_VS_SURROGATE": 21,
+  "LINEAR_OR_STOCHASTIC_NULL": 503,
+  "NONLINEAR_STRUCTURE": 22,
+  "INSUFFICIENT_VALID_SURROGATES": 26
+ },
+ "ch_ablation": {
+  "n": 462,
+  "changes": 48,
+  "taux": 0.1038961038961039
+ },
+ "ch_ablation_par_flux_retire": {
+  "stalk-root": {
+   "changes": 5,
+   "n": 21,
+   "taux": 0.23809523809523808
+  },
+  "odor": {
+   "changes": 3,
+   "n": 21,
+   "taux": 0.14285714285714285
+  },
+  "gill-size": {
+   "changes": 3,
+   "n": 21,
+   "taux": 0.14285714285714285
+  },
+  "stalk-shape": {
+   "changes": 3,
+   "n": 21,
+   "taux": 0.14285714285714285
+  },
+  "stalk-surface-below-ring": {
+   "changes": 3,
+   "n": 21,
+   "taux": 0.14285714285714285
+  },
+  "stalk-color-below-ring": {
+   "changes": 3,
+   "n": 21,
+   "taux": 0.14285714285714285
+  },
+  "veil-type": {
+   "changes": 3,
+   "n": 21,
+   "taux": 0.14285714285714285
+  },
+  "veil-color": {
+   "changes": 3,
+   "n": 21,
+   "taux": 0.14285714285714285
+  },
+  "ring-number": {
+   "changes": 3,
+   "n": 21,
+   "taux": 0.14285714285714285
+  },
+  "cap-shape": {
+   "changes": 3,
+   "n": 21,
+   "taux": 0.14285714285714285
+  },
+  "cap-surface": {
+   "changes": 2,
+   "n": 21,
+   "taux": 0.09523809523809523
+  },
+  "bruises": {
+   "changes": 2,
+   "n": 21,
+   "taux": 0.09523809523809523
+  },
+  "gill-attachment": {
+   "changes": 2,
+   "n": 21,
+   "taux": 0.09523809523809523
+  },
+  "gill-spacing": {
+   "changes": 2,
+   "n": 21,
+   "taux": 0.09523809523809523
+  },
+  "stalk-surface-above-ring": {
+   "changes": 2,
+   "n": 21,
+   "taux": 0.09523809523809523
+  },
+  "cap-color": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "gill-color": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "stalk-color-above-ring": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "ring-type": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "spore-print-color": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "population": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "habitat": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  }
+ },
+ "ch_ablation_par_cible": {
+  "cap-shape": {
+   "changes": 14,
+   "n": 21,
+   "taux": 0.6666666666666666
+  },
+  "stalk-color-below-ring": {
+   "changes": 14,
+   "n": 21,
+   "taux": 0.6666666666666666
+  },
+  "gill-color": {
+   "changes": 11,
+   "n": 21,
+   "taux": 0.5238095238095238
+  },
+  "gill-spacing": {
+   "changes": 2,
+   "n": 21,
+   "taux": 0.09523809523809523
+  },
+  "cap-color": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "gill-size": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "stalk-shape": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "stalk-root": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "stalk-surface-above-ring": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "stalk-color-above-ring": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "spore-print-color": {
+   "changes": 1,
+   "n": 21,
+   "taux": 0.047619047619047616
+  },
+  "cap-surface": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  },
+  "bruises": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  },
+  "odor": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  },
+  "gill-attachment": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  },
+  "stalk-surface-below-ring": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  },
+  "veil-type": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  },
+  "veil-color": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  },
+  "ring-number": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  },
+  "ring-type": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  },
+  "population": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  },
+  "habitat": {
+   "changes": 0,
+   "n": 21,
+   "taux": 0.0
+  }
+ },
+ "ch_transitions_ablation": {
+  "DIM_ANOMALY_VS_SURROGATE -> LINEAR_OR_STOCHASTIC_NULL": 14,
+  "NONLINEAR_STRUCTURE -> LINEAR_OR_STOCHASTIC_NULL": 14,
+  "LINEAR_OR_STOCHASTIC_NULL -> DIM_ANOMALY_VS_SURROGATE": 11,
+  "LINEAR_OR_STOCHASTIC_NULL -> NONLINEAR_STRUCTURE": 9
+ },
+ "ch_add": {
+  "ADD_ALL": {
+   "changes": 3,
+   "n": 22,
+   "taux": 0.13636363636363635
+  },
+  "ADD_entropie_rang": {
+   "changes": 5,
+   "n": 22,
+   "taux": 0.22727272727272727
+  },
+  "ADD_nb_modalites_rares": {
+   "changes": 3,
+   "n": 22,
+   "taux": 0.13636363636363635
+  },
+  "ADD_rarete_moyenne": {
+   "changes": 2,
+   "n": 22,
+   "taux": 0.09090909090909091
+  },
+  "TOUS": {
+   "changes": 13,
+   "n": 88,
+   "taux": 0.14772727272727273
+  }
+ },
+ "katz": {
+  "pilote_agents28_n": 13,
+  "pilote_agents28_taux": 0.022727272727272728,
+  "drivers_agents28": {
+   "Danco": 50,
+   "PermutationEntropy": 40,
+   "Autocorr1": 33,
+   "LocalPCA": 32,
+   "GrassbergerProcaccia": 28,
+   "BoxCounting": 28,
+   "Hurst": 26,
+   "SampleEn": 26,
+   "": 26,
+   "LyapunovRosenstein": 25,
+   "LevinaBickel": 22,
+   "Petrosian": 21,
+   "MFDFASpectrum": 21,
+   "PCA_Participation": 19,
+   "TwoNN": 19,
+   "Higuchi": 19,
+   "VisibilityGraph": 19,
+   "CorrelationD2": 17,
+   "KolmogorovLZ": 15,
+   "MFA": 15,
+   "InformationD1": 15,
+   "Katz": 13,
+   "Sevcik": 13,
+   "PersistentHomology": 13,
+   "GraphCluster": 12,
+   "DFA": 5
+  },
+  "drivers_katz27": {
+   "Danco": 50,
+   "PermutationEntropy": 40,
+   "LocalPCA": 34,
+   "Autocorr1": 33,
+   "BoxCounting": 29,
+   "GrassbergerProcaccia": 28,
+   "Hurst": 27,
+   "SampleEn": 27,
+   "": 26,
+   "LyapunovRosenstein": 25,
+   "LevinaBickel": 22,
+   "MFDFASpectrum": 22,
+   "Petrosian": 21,
+   "Higuchi": 20,
+   "PCA_Participation": 20,
+   "TwoNN": 19,
+   "VisibilityGraph": 19,
+   "CorrelationD2": 17,
+   "InformationD1": 16,
+   "Sevcik": 15,
+   "KolmogorovLZ": 15,
+   "MFA": 15,
+   "GraphCluster": 14,
+   "PersistentHomology": 13,
+   "DFA": 5
+  }
+ },
+ "significatifs_alpha003": {
+  "agents28": 18,
+  "katz27": 18,
+  "perdus": 0,
+  "gagnes": 0,
+  "p_moyen_agents28": 0.539646627881922,
+  "p_moyen_katz27": 0.5371687136393019,
+  "p_manquants": 26,
+  "retention_min": 1.0
+ },
+ "significatifs_full": {
+  "agents28": [],
+  "katz27": []
+ },
+ "ch_full_detail": {
+  "bruises": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.5294117647058824,
+   "p_katz27": 0.5294117647058824,
+   "driver_agents28": "GraphCluster",
+   "driver_katz27": "GraphCluster"
+  },
+  "cap-color": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.0588235294117647,
+   "p_katz27": 0.0588235294117647,
+   "driver_agents28": "LocalPCA",
+   "driver_katz27": "LocalPCA"
+  },
+  "cap-shape": {
+   "verdict": "DIM_ANOMALY_VS_SURROGATE",
+   "p_agents28": 0.6470588235294118,
+   "p_katz27": 0.6470588235294118,
+   "driver_agents28": "LevinaBickel",
+   "driver_katz27": "LevinaBickel"
+  },
+  "cap-surface": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.2352941176470588,
+   "p_katz27": 0.2352941176470588,
+   "driver_agents28": "KolmogorovLZ",
+   "driver_katz27": "KolmogorovLZ"
+  },
+  "gill-attachment": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.5,
+   "p_katz27": 0.5,
+   "driver_agents28": "PersistentHomology",
+   "driver_katz27": "PersistentHomology"
+  },
+  "gill-color": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.5588235294117647,
+   "p_katz27": 0.5588235294117647,
+   "driver_agents28": "VisibilityGraph",
+   "driver_katz27": "VisibilityGraph"
+  },
+  "gill-size": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 1.0,
+   "p_katz27": 1.0,
+   "driver_agents28": "GrassbergerProcaccia",
+   "driver_katz27": "GrassbergerProcaccia"
+  },
+  "gill-spacing": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.8823529411764706,
+   "p_katz27": 0.8823529411764706,
+   "driver_agents28": "MFDFASpectrum",
+   "driver_katz27": "MFDFASpectrum"
+  },
+  "habitat": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.2647058823529412,
+   "p_katz27": 0.2647058823529412,
+   "driver_agents28": "MFDFASpectrum",
+   "driver_katz27": "MFDFASpectrum"
+  },
+  "odor": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.4117647058823529,
+   "p_katz27": 0.3823529411764705,
+   "driver_agents28": "GrassbergerProcaccia",
+   "driver_katz27": "GrassbergerProcaccia"
+  },
+  "population": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.7647058823529411,
+   "p_katz27": 0.7352941176470589,
+   "driver_agents28": "TwoNN",
+   "driver_katz27": "TwoNN"
+  },
+  "ring-number": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.9411764705882352,
+   "p_katz27": 0.9411764705882352,
+   "driver_agents28": "CorrelationD2",
+   "driver_katz27": "CorrelationD2"
+  },
+  "ring-type": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.0588235294117647,
+   "p_katz27": 0.0588235294117647,
+   "driver_agents28": "BoxCounting",
+   "driver_katz27": "BoxCounting"
+  },
+  "spore-print-color": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.1470588235294117,
+   "p_katz27": 0.1470588235294117,
+   "driver_agents28": "Danco",
+   "driver_katz27": "Danco"
+  },
+  "stalk-color-above-ring": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.2058823529411764,
+   "p_katz27": 0.7647058823529411,
+   "driver_agents28": "Katz",
+   "driver_katz27": "Sevcik"
+  },
+  "stalk-color-below-ring": {
+   "verdict": "NONLINEAR_STRUCTURE",
+   "p_agents28": 0.088235294117647,
+   "p_katz27": 0.088235294117647,
+   "driver_agents28": "PermutationEntropy",
+   "driver_katz27": "PermutationEntropy"
+  },
+  "stalk-root": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.3235294117647059,
+   "p_katz27": 0.3235294117647059,
+   "driver_agents28": "Danco",
+   "driver_katz27": "Danco"
+  },
+  "stalk-shape": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.2352941176470588,
+   "p_katz27": 0.2058823529411764,
+   "driver_agents28": "CorrelationD2",
+   "driver_katz27": "CorrelationD2"
+  },
+  "stalk-surface-above-ring": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.3235294117647059,
+   "p_katz27": 0.3235294117647059,
+   "driver_agents28": "Autocorr1",
+   "driver_katz27": "Autocorr1"
+  },
+  "stalk-surface-below-ring": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.6176470588235294,
+   "p_katz27": 0.6176470588235294,
+   "driver_agents28": "PCA_Participation",
+   "driver_katz27": "PCA_Participation"
+  },
+  "veil-color": {
+   "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+   "p_agents28": 0.9705882352941176,
+   "p_katz27": 0.9705882352941176,
+   "driver_agents28": "KolmogorovLZ",
+   "driver_katz27": "KolmogorovLZ"
+  },
+  "veil-type": {
+   "verdict": "INSUFFICIENT_VALID_SURROGATES",
+   "p_agents28": null,
+   "p_katz27": null,
+   "driver_agents28": "",
+   "driver_katz27": ""
+  }
+ },
+ "concordance": {
+  "par_cible": {
+   "bruises": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "cap-color": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "cap-shape": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+    "lecture": "DESACCORD"
+   },
+   "cap-surface": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "gill-attachment": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "gill-color": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "gill-size": {
+    "moteur1_class_FULL": "SATURATED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "DESACCORD"
+   },
+   "gill-spacing": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "habitat": {
+    "moteur1_class_FULL": "SATURATED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "DESACCORD"
+   },
+   "odor": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "population": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "ring-number": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "ring-type": {
+    "moteur1_class_FULL": "SATURATED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "DESACCORD"
+   },
+   "spore-print-color": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "stalk-color-above-ring": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "stalk-color-below-ring": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "NONLINEAR_STRUCTURE",
+    "lecture": "DESACCORD"
+   },
+   "stalk-root": {
+    "moteur1_class_FULL": "SATURATED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "DESACCORD"
+   },
+   "stalk-shape": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "stalk-surface-above-ring": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "stalk-surface-below-ring": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "ACCORD"
+   },
+   "veil-color": {
+    "moteur1_class_FULL": "SATURATED",
+    "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+    "lecture": "DESACCORD"
+   },
+   "veil-type": {
+    "moteur1_class_FULL": "NULL_CONTRADICTED",
+    "champion_FULL": "INSUFFICIENT_VALID_SURROGATES",
+    "lecture": "INDETERMINE"
+   }
+  },
+  "accord": 14,
+  "desaccord": 7,
+  "indetermine": 1,
+  "taux_hors_indetermine": 0.6666666666666666
+ },
+ "m1_full_class": {
+  "NULL_CONTRADICTED": 17,
+  "SATURATED": 5
+ }
+}
